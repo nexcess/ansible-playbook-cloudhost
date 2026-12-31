@@ -56,6 +56,9 @@ done
 
 
 printf "%s\n" "${green}Installing dependencies if needed...${neutral}"
+# requirements.yml uses SSH, but this container has no key. Fetch over HTTPS
+# instead; this only works while the role repos are public (COM-1347).
+docker exec "$container_id" git config --global url."https://github.com/".insteadOf "ssh://git@github.com/"
 docker exec --tty "$container_id" env TERM=xterm /bin/bash -c 'if [ -e /etc/ansible/requirements.yml ]; then ansible-galaxy install -r /etc/ansible/requirements.yml; fi'
 printf "\n"
 
