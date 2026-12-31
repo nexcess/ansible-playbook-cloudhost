@@ -10,7 +10,7 @@ Requirements
 
 - A target host running **Rocky Linux 9** (current) or **CentOS 7** (legacy) — those are the two
   distros `playbooks/os_vars/` and the CI matrix cover.
-- Ansible on the control host, plus `git` so `ansible-galaxy` can fetch roles over `git+https`.
+- Ansible on the control host, plus `git` so `ansible-galaxy` can fetch roles over `git+ssh`, and an SSH key with read access to the `nexcess` org.
 - If you're running `ansible-core` rather than the full `ansible` package: the
   `community.general` (`ini_file`) and `ansible.posix` (`mount`, `sysctl`, `selinux`) collections,
   without which a setup run fails, plus `community.mysql` if you're running the import playbook.

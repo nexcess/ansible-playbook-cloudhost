@@ -1,12 +1,12 @@
 ---
 
-- src: "git+https://github.com/nexcess/ansible-role-server.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-server.git"
   name: "nexcess.server"
-- src: "git+https://github.com/nexcess/ansible-role-interworx.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-interworx.git"
   name: "nexcess.interworx"
-- src: "git+https://github.com/nexcess/ansible-role-puppet.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-puppet.git"
   name: "nexcess.puppet"
-- src: "git+https://github.com/nexcess/ansible-role-php.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-php.git"
   name: "nexcess.php"
-- src: "git+https://github.com/nexcess/ansible-role-mariadb.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-mariadb.git"
   name: "nexcess.mariadb"

@@ -62,7 +62,7 @@ flowchart TD
 ansible.cfg                  # roles_path=./roles, fact caching, ssh pipelining
 playbook                     # entry point: wipes+reinstalls galaxy roles, curls puppet-config
                              #   Hiera YAML into project_vars/, runs playbooks/$1.yml per zone
-requirements.yml             # galaxy role sources (all git+https from nexcess/*)
+requirements.yml             # galaxy role sources (all git+ssh from nexcess/*)
 playbooks/
   setup.yml                  # primary: branches on /etc/nexcess (see Deployment flow)
   base.yml                   # nexcess.server + the os_vars/inventory var loading
